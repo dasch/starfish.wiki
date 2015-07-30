@@ -10,7 +10,7 @@ Tracks a _branch_ within a project.
 
 #### Channel
 
-A place where projects run. Could be e.g. "Staging", "Production", etc.
+A named deployment target for a project. Could be e.g. "Staging", "Production", etc. Points to a cluster.
 
 #### Build
 
@@ -24,3 +24,6 @@ A set of key-value pairs describing the ENV of a project. Specific to a channel.
 
 The combination of a build and a configuration – deployed to a single channel.
 
+#### Cluster
+
+A place where projects run.
