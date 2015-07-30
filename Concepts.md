@@ -14,15 +14,15 @@ A named deployment target for a project. Could be e.g. "Staging", "Production", 
 
 #### Build
 
-Refers to a specific _commit_ in a branch in a pipeline.
+Refers to a specific _commit_ in a branch in a pipeline. Collects information about CI, Docker images, etc. for the commit.
 
 #### Configuration
 
-A set of key-value pairs describing the ENV of a project. Specific to a channel.
+A set of key-value pairs describing the ENV of a project. Specific to a channel. Immutable and versioned.
 
 #### Release
 
-The combination of a build and a configuration – deployed to a single channel.
+The combination of a build and a configuration – deployed to a single channel. Immutable and versioned.
 
 #### Cluster
 
