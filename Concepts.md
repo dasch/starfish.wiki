@@ -26,4 +26,4 @@ The combination of a build and a configuration – deployed to a single channel.
 
 #### Cluster
 
-A place where projects run.
+A place where projects run. Global across all projects.
